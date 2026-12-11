@@ -1,2 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://khasgeo.onrender.com/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://khasgeo.onrender.com/</loc></url>
+<url><loc>https://khasgeo.onrender.com/medleg.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/medleg/talbai-perimetr.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/medleg/zurag-masshtab.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/uilchilgee/gazryn-kadastr.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/uilchilgee/ergeltiin-tseg.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/uilchilgee/hyanan-batalgaa.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/uilchilgee/bair-zuin-zuraglal.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/uilchilgee/barilgiin-geodezi.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/uilchilgee/guitsetgeliin-zuraglal.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/tootsooluur.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/medee.html</loc></url>
+<url><loc>https://khasgeo.onrender.com/medee/egazar-tuluvlusun-gazar.html</loc></url>
+</urlset>
