@@ -1,41 +1,186 @@
 <!doctype html>
-<html lang="mn"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="Газрын кадастр, геодезийн зургаан үйлчилгээний талаар лавлах веб туслах."><link rel="canonical" href="https://khasgeo.onrender.com/chat.html"><title>Хас кадастр, геодези төв | Веб туслах</title>
+<html lang="mn"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="description" content="Газрын кадастр, геодезийн зургаан үйлчилгээний талаар лавлах веб туслах."><link rel="canonical" href="https://khasgeo.onrender.com/chat.html"><title>Хас кадастр, геодези төв | Веб туслах</title>
 <style>:root{--gold:#bc8e42;--cream:#f8f5ed;--ink:#241d15}*{box-sizing:border-box}body{margin:0;padding:clamp(12px,4vw,30px);background:var(--cream);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:42rem;margin:auto;background:white;border:1px solid #dcccb3;border-radius:18px;overflow:hidden}header{padding:1rem 1.25rem;background:#241d15;color:white}header a{color:#f5d48c;text-decoration:none;font-weight:750;letter-spacing:.1em}h1{margin:.2rem 0;font-size:1.4rem}.inside{padding:clamp(14px,4vw,24px)}.topics,.actions{display:flex;gap:.5rem;flex-wrap:wrap}button,.actions a{padding:.55rem .7rem;border:1px solid var(--gold);border-radius:8px;background:white;color:var(--ink);font:inherit;min-height:44px;cursor:pointer;text-decoration:none}.actions a:first-child,form button{background:#e5bd68;font-weight:700}form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem;margin:1rem 0}label{grid-column:1/-1;font-weight:650}input{min-width:0;border:1px solid #887663;font:inherit;border-radius:8px;padding:.55rem}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #946718;outline-offset:2px}#answer{padding:.8rem;background:var(--cream);border-radius:8px}small{display:block;margin-top:.8rem;color:#514738}</style>
-<script src="/khasgeo-measurement.js"></script><script defer src="https://cloud.umami.is/script.js" referrerpolicy="no-referrer" data-website-id="6b51eba2-0dbc-447e-b15e-d3fcfbca071a" data-domains="khasgeo.onrender.com" data-do-not-track="true" data-exclude-search="true" data-exclude-hash="true" data-fetch-credentials="omit" data-before-send="khasGeoMeasurementPayload"></script><main><header><a href="/">KHAS GEO · Нүүр</a><h1>Үйлчилгээний автомат туслах</h1></header><section class="inside">
+<main><header><a href="/">KHAS GEO · Нүүр</a><h1>Үйлчилгээний автомат туслах</h1></header><section class="inside">
 <div class="topics" aria-label="Түгээмэл асуулт"><button data-q="кадастрын зураг">Газрын кадастрын зураг боловсруулах</button><button data-q="эргэлтийн цэг">Газрын эргэлтийн цэг тогтоох</button><button data-q="хянан баталгаа">Газрын төлөв байдал, чанарын хянан баталгаа</button><button data-q="байр зүйн зураг">Байр зүйн зураглал</button><button data-q="тэг тэнхлэг">Барилгын улаан шугам, тэг тэнхлэг татах</button><button data-q="гүйцэтгэлийн зураг">Барилга байгууламжийн гүйцэтгэлийн хэмжилт, зураглал</button><button data-q="үнэ хэд вэ">Үнэ, хугацаа</button></div>
-<form id="chat" autocomplete="off"><label for="q">Та юу хийлгэх гэж байна?</label><input id="q" placeholder="Жишээ: кадастар хэд вэ?" maxlength="200" autocomplete="off" aria-describedby="privacy" required><button type="submit">Асуух</button></form>
-<p id="answer" role="status" aria-live="polite" aria-atomic="true">Сайн байна уу? Хас кадастр, геодези төвийн автомат туслах байна. Үйлчилгээнээс сонгох эсвэл асуултаа бичээрэй.</p>
+<form id="chat" autocomplete="off"><label for="q">Та юу хийлгэх гэж байна?</label><input id="q" spellcheck="false" placeholder="Жишээ: кадастар хэд вэ?" maxlength="200" autocomplete="off" aria-describedby="privacy" required><button type="submit">Асуух</button></form>
+<p id="answer" role="status" aria-live="polite" aria-atomic="true">Сайн байна уу? Хас кадастр, геодези төвийн автомат туслах байна. Үйлчилгээнээс сонгох эсвэл асуултаа бичээрэй. 8025-4341 утсаар лавлана уу.</p>
 <div class="actions"><a href="tel:+97680254341">8025-4341 рүү залгах</a></div>
-<small id="privacy">Асуултыг энэ төхөөрөмж дээр боловсруулна. Чатад нэр, утас, хаяг, хувийн баримт бүү оруулаарай. Үйлчилгээний захиалга, үнийн санал, ажлын хуваарийг 8025-4341 дугаараар тохиролцоно.</small>
+<small id="privacy">Асуултыг зөвхөн энэ төхөөрөмж дээр боловсруулна. Чатын асуултыг серверт илгээхгүй, хадгалахгүй. Чатад нэр, утас, хаяг, хувийн баримт бүү оруулаарай. Үйлчилгээний захиалга, үнийн санал, ажлын хуваарийг 8025-4341 дугаараар тохиролцоно.</small>
 <noscript><p>Автомат туслах ажиллахгүй бол 8025-4341 руу залгаарай.</p></noscript></section></main><footer style="margin:.75rem auto;text-align:center"><span class="khasgeo-rights" style="display:inline-block;margin:.35rem .4rem">© 2026 «Хас баян ундармал» ХХК · <a href="/buteel-ashiglah.html">Бүтээл ашиглах нөхцөл</a></span></footer>
 <script id="engine">
-const RULES=[
-['pickup','бэлэн зураг|зураг бэлэн|баримт авах|хаанаас авах|бэлэн болсон|belen zurag|barimt avah|haanaas avah','Бэлэн зураг, баримт авах бол 8025-4341 руу залгаж цагаа тохироорой. Уулзах байршлыг ажилтан зөвхөн хувиар илгээнэ.'],
-['boundary','цэг тогтоох|цэг тогтоолгох|эргэлтийн цэг|хашааны булан|хил зааг|газрын хил|хашааны хил|хашааны цэг|цэг тавих|хашаа|хашааны|булан|цэг|хил|hashaa|bulan|tseg|hil zaag|hashaanii','Газрын эргэлтийн цэг тогтоох талаар 8025-4341 дугаарт лавлаарай. Хашааны булан, бүртгэлтэй хил таарч байгаа эсэхийг байршлаар нь тодруулна. Улаанбаатар орчим, Налайх, Багахангай, Төв аймгийн ойрын бүсэд байршлаас хамаарч дуудлагаар очно.'],
-['cadastre','кадастр|кадастар|кадастер|кадастрын|газрын зураг|kadastr|kadastar|cadastre|cadastr|gazriin zurag|gazryn zurag','Газрын кадастрын зураг боловсруулах болон өмнөх зургаа шинэчлэх талаар утсаар лавлана уу. Зайнаас хийх боломжийг ажилтан баримт, мэдээллээр нь шалгана. 8025-4341 утсаар лавлаарай.'],
-['quality','хянан баталгаа|хянанбаталгаа|хянан баталгааны|газрын чанар|hyanan batalgaa|khyanan batalgaa|hyananbatalgaa','Газрын төлөв байдал, чанарын хянан баталгаа хийлгэх бол 8025-4341 дугаарт лавлаарай. Улаанбаатарын ойр бүс болон Дорнод, Хэнтий, Завхан орчимд хийх боломжийг байршлаар нь тодруулна.'],
-['topo','байр зүй|байр зүйн|байрзүй|байрзүйн|топо зураг|топозураг|топо|топограф|bair zui|bairzui|topo','Байр зүйн зураглал нь барилга, зам, шугам сүлжээний зураг төсөлд ашиглах дэвсгэр зураг бэлтгэхэд хамаарна. Ажилтанд газрын байршил, ойролцоох талбай эсвэл шугамын урт, шаардсан масштабаа хэлээрэй.'],
-['engineering','тэг тэнхлэг|улаан шугам|тэг татах|тэнхлэг|тэнхлэг тавих|суурийн цэг|барилга|барилгын|хазайлт|өндөржилт|tenkhleg|tenhleg|teg tatah|barilga','Барилгын улаан шугам, тэг тэнхлэг татах талаар 8025-4341 дугаарт лавлаарай. Барилгын байршил, ажлын үе шат, батлагдсан зураг төсөл байгаа эсэхийг хэлээрэй. Бусад инженерийн хэмжилтийн талаар мөн утсаар лавлана уу.'],
-['asbuilt','гүйцэтгэлийн хэмжилт|гүйцэтгэл|гүйцэтгэлийн|гйүцэтгэл|гүйцэтгэлийн зураг|гүйцэтгэл зураг|төмөр зам|авто зам|цахилгааны шугам|as built|guitsetgel','Барилга байгууламжийн гүйцэтгэлийн хэмжилт, зураглал хийлгэх бол 8025-4341 дугаарт лавлаарай. Объектын төрөл, байршил, хэмжих хэсэг болон ажлын үе шатаа хэлээрэй.'],
-['land','газар авна|газар авах|газар зарна|газар хайж|газрын зар|gazar avna|gazar avah|gazar zarna|gazar haij','Газрын зар хайж байна уу, эсвэл авах гэж буй газрынхаа кадастр, хашааны хилийг шалгуулах уу? Манайх зураг, хэмжилтийн үйлчилгээ үзүүлдэг.'],
-['quote','үнэ|үнэлгээ|үнийн|төлбөр|төлбөрийн|хэдээр|хэд вэ|хэдийн|хугацаа|хэд хоног|une|tolbor|hed ve|hedeer|hugatsaa','Үйлчилгээний үнэ, хугацааг ажлын цар хүрээ, байршил, гүйцэтгэх нөхцөлөөс хамааруулан тохиролцоно. Үнийн санал авах бол 8025-4341 дугаарт залгаарай.'],
-['order','захиалга|захиалъя|захиалах|захиалсан|хийлгэе|хүсэлт|zahialga|zahialah|order','Үйлчилгээний захиалга, үнийн санал, ажлын хуваарийг 8025-4341 дугаараар тохиролцоно.'],
-['contact','хаяг|хаягаа|байршил|байршлаа|хаана байдаг|хаана бгаа|утас|утсаа|hayag|khayag|bairshil|utas','Хас кадастр, геодези төв дуудлагаар үйлчилдэг. Ажлын боломж, уулзах зохицуулалтыг 8025-4341 утсаар лавлаарай.'],
-['hours','ажлын цаг|ажиллах цаг|цагийн хуваарь|хэд хүртэл|ажиллаж байна уу|ajliin tsag|ajillah tsag','Ажлын цагийг 8025-4341 утсаар лавлаарай.'],
-['hello','сайн байна уу|сайн уу|сайнуу|sain uu|sain baina uu|hi|hello','Сайн байна уу? Үйлчилгээнээс сонгох эсвэл асуултаа өөрийнхөөрөө бичээрэй.']];
-const norm=s=>String(s).normalize('NFKC').toLowerCase().replace(/ё/g,'е').replace(/[’']/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-const fuzzy=new Set('кадастр кадастар kadastr kadastar байрзүй топозураг хянанбаталгаа гүйцэтгэл guitsetgel хашааны тэнхлэг хугацаа байршил'.split(' '));
-function edit1(a,b){if(a===b||Math.abs(a.length-b.length)>1)return false;let i=0;while(i<Math.min(a.length,b.length)&&a[i]===b[i])i++;return a.length===b.length?a.slice(i+1)===b.slice(i+1)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2)):a.length>b.length?a.slice(i+1)===b.slice(i):a.slice(i)===b.slice(i+1);}
-function ask(raw,opts={}){const o=String(raw??'').slice(0,200),q=norm(o),p=' '+q+' ',t=q.split(' ');
-const scores=RULES.map(([key,d,text])=>[key,text,Math.max(0,...d.split('|').map(norm).map(a=>p.includes(' '+a+' ')?10+a.split(' ').length*5:fuzzy.has(a)&&t.some(w=>w.length>=6&&edit1(a,w))?5:0))]);
-const get=k=>scores.find(x=>x[0]===k);
-const ans=(k,v=get(k)?.[1])=>({key:k,text:v});
-if(/@|(?:\d[\s-]*){8,}/.test(o)||/(регистр|паспорт|иргэний үнэмлэх)/.test(q))return ans('private','Энэ чатад хувийн мэдээлэл, утас, регистр, баримт оруулахгүй байгаарай. Ажилтантай 8025-4341 утсаар холбогдоно уу.');
-if(get('pickup')[2])return ans('pickup');if(get('hours')[2])return ans('hours');
-const service=scores.slice(1,7).filter(x=>x[2]).sort((a,b)=>b[2]-a[2]);
-if(service.length){const [x,y]=service;const titles={"boundary":"Газрын эргэлтийн цэг тогтоох","cadastre":"Газрын кадастрын зураг боловсруулах","quality":"Газрын төлөв байдал, чанарын хянан баталгаа","topo":"Байр зүйн зураглал","engineering":"Барилгын улаан шугам, тэг тэнхлэг татах","asbuilt":"Барилга байгууламжийн гүйцэтгэлийн хэмжилт, зураглал"};if(y&&x[2]===y[2])return ans('clarify',titles[x[0]]+' эсвэл '+titles[y[0]]+': алийг нь түрүүлж лавлах вэ?');return ans(x[0],x[1]+(get('quote')[2]?' '+get('quote')[1]:'')+(get('order')[2]?' '+get('order')[1]:''));}
-for(const k of ['land','quote','order','contact','hello'])if(get(k)[2])return ans(k);
-return ans('fallback','Дээрх үйлчилгээнээс сонгох эсвэл асуултаа өөрийнхөөрөө бичээрэй. Бусад мэдээллийг 8025-4341 дугаараар лавлана уу.');
+// KHAS GEO — санал болгож буй таних дүрэм (2026-12-20).
+// Зөвхөн төхөөрөмж дээр ажиллана. Асуултыг хадгалах, дамжуулах кодгүй.
+const PHONE = '8025-4341';
+const CALL = PHONE + ' утсаар лавлана уу.';
+const QUOTE = 'Үнэ, хугацааг ажлын цар хүрээ, байршил, гүйцэтгэх нөхцөлөөс хамааруулан тохиролцоно.';
+const norm = s => String(s ?? '').normalize('NFKC').toLowerCase()
+  .replace(/ё/g, 'е').replace(/[’']/g, '')
+  .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+// 3: тодорхой хэллэг; 2: ялгах түлхүүр/галиг; 1: хязгаарлагдмал үсгийн алдаа.
+// Ерөнхий "барилга", "цэг", "зам", "зураг", "өндөржилт" дангаараа үйлчилгээ биш.
+const SERVICES = [
+  {
+    key: 'cadastre', title: 'Газрын кадастрын зураг боловсруулах',
+    strong: 'кадастрын зураг|кадастрын зургаа|кадастар зураг|кадастр зураг|газрын кадастр|нэгж талбарын зураг|kadastr zurag|kadastar zurag|gazriin kadastr',
+    core: 'кадастр|кадастар|кадастер|кадастрын|кадастраа|кадастараа|газрын зураг|kadastr|kadastar|kadastriin|cadastre|cadastr|gazriin zurag|gazryn zurag',
+    fuzzy: 'кадастр|кадастар|кадастрын|kadastr|kadastar',
+    reply: 'Газрын нэгж талбарын байршил, хил зааг, хэлбэр, талбайн хэмжээг кадастрын зурагт тусгана. Шинээр зураг боловсруулах эсвэл өмнөх зургаа шинэчлэх боломжийг утсаар тодруулна.'
+  },
+  {
+    key: 'boundary', title: 'Газрын эргэлтийн цэг тогтоох',
+    strong: 'эргэлтийн цэг|эргэлтийн цэгийг|эргэлтийн цэгээ|хашааны булан|хашааны буланг|хашааныхаа буланг|хашааны цэг|хашааны цэгний|хашааны хил|газрын хил тогтоох|газрын хил|хил зааг тогтоох|hashaanii bulan|hashaanii tseg|ergeltiin tseg|gazriin hil|hiliin tseg',
+    core: 'цэг тогтоох|цэг тогтоолгох|цэг тогтоолгоё|цэгээ тогтоолгох|хил зааг|хилээ тогтоолгох|хашааны булангаа|хашаа татах|хашаа барих|hashaa barih|tseg togtooh|tseg togtoolgoh|hil zaag',
+    fuzzy: 'эргэлтийн цэг|хашааны булан|хашааны цэг|ergeltiin tseg|hashaanii bulan',
+    reply: 'Кадастрын мэдээлэлд бүртгэгдсэн газрын эргэлтийн цэгийг газар дээр тогтоох ажил. Хашаа барих, шинэчлэхийн өмнө хил заагаа тодруулахад ашиглана.'
+  },
+  {
+    key: 'quality', title: 'Газрын төлөв байдал, чанарын хянан баталгаа',
+    strong: 'хянан баталгаа|хянан баталгааны|хянан баталгааг|газрын төлөв байдал|газрын чанарын үнэлгээ|газрын чанар|hyanan batalgaa|khyanan batalgaa|hyanan batlagaa|khyanan batlagaa|gazriin chanar',
+    core: 'хянанбаталгаа|хянанбаталгааны|хянанбаталгааг|газрын чанарын|hyananbatalgaa|khyananbatalgaa|hyanan batalgaanii',
+    fuzzy: 'хянан баталгаа|хянанбаталгаа|хянан баталгааны|hyanan batalgaa|khyanan batalgaa',
+    reply: 'Газрын төлөв байдал, чанарыг үнэлэх хянан баталгааны ажил. Газрын зориулалт, талбайн хэмжээ болон өмнөх дүгнэлт байгаа эсэхээс хамаарч шаардлагатай мэдээлэл, баримт бичгийг утсаар тодруулна.'
+  },
+  {
+    key: 'topo', title: 'Байр зүйн зураглал',
+    strong: 'байр зүйн зураг|байр зүйн зураглал|байр зүйн зургаа|байрзүйн зураг|байрзүйн зургаа|байрзүйн зураглал|топо зураг|топо авах|топо зураглал|дэвсгэр зураг|газрын гадаргын өндөржилт|газрын гадаргын өндөржилтийн|bair zuin zurag|bair zuin zuraglal|bair zui|bairzui|topo zurag|topo avah|topo avna',
+    core: 'байр зүй|байр зүйн|байрзүй|байрзүйн|топо|топогоо|топозураг|топограф|topo|topog|topograph|bairzui|bairzuin',
+    fuzzy: 'байрзүй|байрзүйн|байр зүйн зураг|топозураг|топограф|bair zuin zurag',
+    reply: 'Барилга, зам, инженерийн шугам сүлжээний зураг төсөлд ашиглах дэвсгэр зураг, газрын гадаргын өндөржилтийн байр зүйн зураглал. Талбайн хэмжээ буюу шугамын урт, зураглалын зориулалт, шаардлагатай масштабыг утсаар тодруулна.'
+  },
+  {
+    key: 'engineering', title: 'Барилгын улаан шугам, тэг тэнхлэг татах',
+    strong: 'тэг тэнхлэг|тэг тэнхлэгээ|улаан шугам|улаан шугамаа|тэг татах|тэгээ татуулах|ноль авах|ноль татах|нол авах|нол татах|тэг авах|тэнхлэг тавих|суурийн цэг|суурийн цэгээ|фундаментын цэг|фундаментын тэг|ulaan shugam|teg tenhleg|teg tenkhleg|teg tatah|nol avah|noli avah|suuriin tseg|fundamentiin tseg',
+    core: 'тэнхлэг|тэнхлэгээ|разбивка|разбивк|tenhleg|tenkhleg|razbivka',
+    fuzzy: 'тэнхлэг|улаан шугам|суурийн цэг|разбивка|tenkhleg|tenhleg',
+    reply: 'Батлагдсан зураг төслийн дагуу барилгын улаан шугам, тэг тэнхлэг, суурийн цэгийг газар дээр тогтоох болон барилга угсралтын үеийн геодезийн хэмжилтийн талаар лавлах боломжтой.'
+  },
+  {
+    key: 'asbuilt', title: 'Барилга байгууламжийн гүйцэтгэлийн хэмжилт, зураглал',
+    strong: 'барилгын гүйцэтгэл|барилгын гүйцэтгэлийн|гүйцэтгэлийн хэмжилт|гүйцэтгэлийн зураг|гүйцэтгэлийн зургаа|гүйцэтгэлийн зураглал|гүйцэтгэл зураг|бодит гүйцэтгэл|бодит байршлын зураг|as built|asbuilt|guitsetgeliin zurag|guitsetgeliin hemjilt|barilgiin guitsetgel',
+    core: 'гүйцэтгэл|гүйцэтгэлийн|гүйцэтгэлээ|гйүцэтгэл|guitsetgel|guitsetgeliin|gvitsetgel|guytsetgel|guitcetgel',
+    fuzzy: 'гүйцэтгэл|гүйцэтгэлийн|guitsetgel|guitsetgeliin|gvitsetgel',
+    reply: 'Барилга байгууламж, зам, инженерийн шугам сүлжээний бодит байршил, хэмжээг тодорхойлох гүйцэтгэлийн хэмжилт, зураглал. Объектын төрөл, хэмжих хэсэг, ажлын үе шатыг утсаар тодруулна.'
+  }
+];
+
+const GENERAL = {
+  pickup: 'бэлэн зураг|зураг бэлэн|баримт авах|хаанаас авах|бэлэн болсон|belen zurag|barimt avah|haanaas avah',
+  quote: 'үнэ|үнээр|үнэлгээ|үнийн|төлбөр|төлбөрийн|хэдээр|хэд вэ|хэдийн|хэр үнэтэй|хэр их|хугацаа|хэд хоног|хэд хонох|хэзээ|өнөөдөр амжих|маргааш амжих|une|uniin|tolbor|hed ve|hedvee|hedeer|hed honog|hugatsaa|hezee|unetei',
+  order: 'захиалга|захиалъя|захиалъё|захиалах|захиалсан|хийлгэе|хийлгэеэ|хүсэлт|zahialga|zahialah|zahialya|order',
+  contact: 'хаяг|хаягаа|байршил|байршлаа|хаана байдаг|хаана бгаа|хаана байгаа|утас|утасны дугаар|утсаа|hayag|khayag|bairshil|utas|haana bdg',
+  hours: 'ажлын цаг|ажиллах цаг|цагийн хуваарь|хэд хүртэл|ажиллаж байна уу|ajliin tsag|ajillah tsag',
+  land: 'газар авна|газар авах|газар зарна|газар хайж|газрын зар|gazar avna|gazar avah|gazar zarna|gazar haij',
+  hello: 'сайн байна уу|сайн уу|сайнуу|сайн бна уу|sain uu|sain baina uu|sainuu|hi|hello',
+  building: 'барилга|барилгын|барилга байгууламж|barilga|barilgiin|barilgiin hemjilt',
+  road: 'замын хэмжилт|зам хэмжих|шугам сүлжээний хэмжилт|zamiin hemjilt',
+  other: 'өндөржилт|өндөржилтийн|хазайлт|нивелир|трасс|репер|шорооны куб|ondorjilt|hazailt|nivelir|reper'
+};
+const words = s => norm(s).split(' ').filter(Boolean);
+const phrases = s => s.split('|').map(words);
+
+function exact(tokens, phrase) {
+  return tokens.some((_, i) => phrase.every((w, j) => tokens[i + j] === w));
+}
+
+// Нэг тэмдэгт нэмэх, хасах, солих эсвэл хөрш хоёр тэмдэгт солигдох.
+function edit1(a, b) {
+  if (a === b || Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < Math.min(a.length, b.length) && a[i] === b[i]) i++;
+  if (a.length === b.length) {
+    return a.slice(i + 1) === b.slice(i + 1) ||
+      (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+  }
+  return a.length > b.length ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+}
+
+function fuzzyMatch(tokens, phrase) {
+  return tokens.some((_, i) => {
+    let errors = 0;
+    for (let j = 0; j < phrase.length; j++) {
+      const a = phrase[j], b = tokens[i + j];
+      if (a === b) continue;
+      // Богино, ерөнхий үгсийг таамгаар нөхөхгүй.
+      if (!b || a.length < 6 || b.length < 5 || !edit1(a, b) || ++errors > 1) return false;
+    }
+    return errors === 1;
+  });
+}
+
+const compiled = SERVICES.map(s => ({
+  ...s, strong: phrases(s.strong), core: phrases(s.core), fuzzy: phrases(s.fuzzy)
+}));
+const general = Object.fromEntries(Object.entries(GENERAL).map(([k, v]) => [k, phrases(v)]));
+const has = (tokens, key) => general[key].some(p => exact(tokens, p));
+const title = key => SERVICES.find(s => s.key === key).title;
+
+function candidates(tokens) {
+  return compiled.map(s => ({
+    ...s,
+    score: s.strong.some(p => exact(tokens, p)) ? 3 :
+      s.core.some(p => exact(tokens, p)) ? 2 :
+      s.fuzzy.some(p => fuzzyMatch(tokens, p)) ? 1 : 0
+  })).filter(s => s.score).sort((a, b) => b.score - a.score);
+}
+
+function ask(raw) {
+  const input = String(raw ?? '').normalize('NFKC').slice(0, 200);
+  const tokens = words(input);
+  const q = tokens.join(' ');
+  const hit = key => has(tokens, key);
+  const result = (key, message, extra = {}) => ({ key, text: message + ' ' + CALL, ...extra });
+  const clarify = (keys, message) => result('clarify', message ||
+    keys.map(title).join(' эсвэл ') + ' — алийг нь хийлгэх гэж байгаагаа тодруулна уу.',
+    { candidates: keys });
+
+  // Боломжит хувийн мэдээллийг эхэлж танина. Бодит оруулгыг хариунд хуулж харуулахгүй.
+  if (/@|(?:\d[\s().-]*){8,}|(?:[А-ЯЁӨҮа-яёөүA-Za-z]{2}\s*\d{8})/u.test(input) ||
+      /(?:регистр|паспорт|иргэний үнэмлэх|миний нэр|миний хаяг|гэрийн хаяг|register number|mini ner|minii ner|minii hayag)/u.test(q)) {
+    return result('private', 'Энэ чатад нэр, утас, регистр, хаяг, хувийн баримт бичиг оруулах хэрэггүй.');
+  }
+
+  if (hit('pickup')) return result('pickup', 'Бэлэн зураг, баримт авах цаг, уулзах зохицуулалтыг ажилтантай утсаар тохиролцоно.');
+  const ranked = candidates(tokens);
+  if (ranked.length) {
+    const best = ranked[0];
+    // Хоёр тодорхой үйлчилгээ зэрэгцсэн бол таамгаар нэгийг сонгохгүй.
+    // Харин "кадастрын эргэлтийн цэг" зэрэгт тодорхой хэллэг ерөнхий нэрээс давуу.
+    const equallySpecific = ranked.filter(s => s.score === best.score);
+    const conjunction = /(?:^| )(?:бас|ба|болон|хоёуланг|хоёуланг нь|мөн|ba|bas|bolon)(?: |$)/u.test(q);
+    const separateKeys = new Set(input.split(/[,;\/\n]+/u).flatMap(part => {
+      const matches = candidates(words(part));
+      return matches.length && matches[0].score >= 2
+        ? matches.filter(s => s.score === matches[0].score).map(s => s.key) : [];
+    }));
+    const simultaneous = conjunction || separateKeys.size > 1
+      ? ranked.filter(s => s.score >= 2) : equallySpecific;
+    if (simultaneous.length > 1) {
+      return clarify(simultaneous.map(s => s.key),
+        simultaneous.map(s => s.title).join('; ') + ' — алийг нь эсвэл хоёуланг нь хийлгэх гэж байна вэ?' +
+        (hit('quote') ? ' ' + QUOTE : ''));
+    }
+    let message = best.reply;
+    if (hit('quote') || hit('order')) message += ' ' + QUOTE;
+    if (hit('hours')) message += ' Ажлын цагийг утсаар тодруулна.';
+    return result(best.key, message);
+  }
+  if (hit('hours')) return result('hours', 'Ажлын цаг, уулзах боломжийг утсаар тодруулна.');
+  if (hit('land')) return result('land', 'Манайх газрын зарын бус, зураг ба хэмжилтийн үйлчилгээний талаар мэдээлэл өгдөг. Газрын кадастр эсвэл хил заагийн хэмжилт хэрэгтэй бол лавлана уу.');
+  if (hit('building')) return clarify(['engineering', 'asbuilt'],
+    'Барилгын тэг тэнхлэг, суурийн цэгийг газар дээр тогтоох ажил уу, эсвэл баригдсан хэсгийн гүйцэтгэлийн хэмжилт, зураглал уу?' +
+    (hit('quote') ? ' ' + QUOTE : ''));
+  if (hit('road')) return clarify(['topo', 'asbuilt'],
+    'Зураг төсөлд зориулсан байр зүйн зураглал уу, эсвэл хийгдсэн ажлын гүйцэтгэлийн хэмжилт үү?' +
+    (hit('quote') ? ' ' + QUOTE : ''));
+  if (hit('other')) return result('other', 'Инженерийн хэмжилтийн төрөл, ажлын шаардлага болон хийж гүйцэтгэх боломжийг ажилтантай утсаар тодруулна.' +
+    (hit('quote') ? ' ' + QUOTE : ''));
+  if (hit('quote')) return result('quote', QUOTE);
+  if (hit('order')) return result('order', 'Үйлчилгээний захиалга, үнийн санал, ажлын хуваарийг утсаар тохиролцоно.');
+  if (hit('contact')) return result('contact', 'Хас кадастр, геодези төвийн үйлчилгээ, уулзах байршил болон ажлын боломжийг утсаар тодруулна.');
+  if (hit('hello')) return result('hello', 'Сайн байна уу? Дээрх зургаан үйлчилгээнээс сонгох эсвэл хийлгэх ажлынхаа төрлийг бичээрэй.');
+  return result('fallback', 'Асуултыг тодорхой таньсангүй. Дээрх зургаан үйлчилгээнээс сонгох эсвэл хийлгэх ажлын төрлийг товч бичээрэй.');
 }
 </script><script>
 const field=document.getElementById('q'),out=document.getElementById('answer');function show(s){out.textContent=ask(s).text;field.value=''}document.getElementById('chat').addEventListener('submit',e=>{e.preventDefault();show(field.value)});document.querySelectorAll('[data-q]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.q)));
